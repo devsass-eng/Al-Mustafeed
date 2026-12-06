@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import {
   CheckCircle,
-  Camera,
   Phone,
   MapPin,
   MessageCircle,
@@ -196,19 +195,21 @@ export default function AdmissionsPage() {
                   Required Student Attire
                 </h3>
 
-                {/* Placeholder box */}
-                <div className="placeholder-box flex flex-col items-center justify-center gap-3 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50 py-10 sm:py-14 px-4 sm:px-6 text-center mb-5">
-                  <Camera className="w-12 h-12 text-gray-400" />
-                  <p className="font-semibold text-gray-600 text-base">
-                    Student Attire Photograph
-                  </p>
-                  <p className="text-gray-400 text-sm max-w-xs">
-                    An official photograph of the required student attire will be displayed here.
-                  </p>
+                {/* Official Student Attire Photograph */}
+                <div className="rounded-xl overflow-hidden bg-green-50/50 border border-green-100 p-3 sm:p-4 mb-5 flex justify-center">
+                  <img
+                    src="/images/student-attire.jpeg"
+                    alt="Official AL-MUSTAFEED Required Student Attire"
+                    className="w-full max-w-xs sm:max-w-sm max-h-[420px] object-contain rounded-lg shadow-sm"
+                  />
                 </div>
 
-                <p className="text-sm text-gray-500 text-center italic">
-                  Contact the institution for details about the required student attire.
+                <p className="text-sm text-gray-600 text-center">
+                  Official AL-MUSTAFEED student attire. Contact the institution on{' '}
+                  <a href="tel:0548863530" className="text-primary font-semibold hover:underline">
+                    0548863530
+                  </a>{' '}
+                  for full uniform details.
                 </p>
               </div>
             </div>
