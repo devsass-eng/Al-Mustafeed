@@ -22,8 +22,8 @@ export default function Footer() {
   return (
     <footer className="bg-primary text-white">
       {/* Top section */}
-      <div className="container-custom py-14">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div className="container-custom py-10 sm:py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
 
           {/* Brand */}
           <div className="lg:col-span-1">
@@ -115,7 +115,7 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-green-800">
-        <div className="container-custom py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-green-200">
+        <div className="container-custom pt-5 pb-20 sm:pb-5 flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-3 text-xs sm:text-sm text-green-200 text-center sm:text-left">
           <p>© 2026 AL-MUSTAFEED. All Rights Reserved.</p>
           <p className="text-center">
             Established 2021 · Founder: Sulemana Fahad · Tamale, Ghana

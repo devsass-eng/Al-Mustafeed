@@ -114,7 +114,7 @@ export default function AdmissionsPage() {
   // ── Render ──────────────────────────────────────────────────────────────────
 
   return (
-    <main>
+    <div>
       {/* ── 1. PageHero ─────────────────────────────────────────────────────── */}
       <PageHero
         title="Admissions"
@@ -136,7 +136,7 @@ export default function AdmissionsPage() {
           </div>
 
           {/* Quick info badges */}
-          <div className="flex flex-wrap justify-center gap-4 mt-8">
+          <div className="flex flex-wrap justify-center gap-2.5 sm:gap-4 mt-6 sm:mt-8">
             {[
               { emoji: '📚', label: 'Open to all prospective students' },
               { emoji: '🕌', label: 'Qur\'anic & Islamic education' },
@@ -144,9 +144,9 @@ export default function AdmissionsPage() {
             ].map(({ emoji, label }) => (
               <div
                 key={label}
-                className="flex items-center gap-2 bg-green-50 border border-green-200 text-green-800 font-medium px-5 py-3 rounded-full text-sm shadow-sm"
+                className="flex items-center gap-2 bg-green-50 border border-green-200 text-green-800 font-medium px-3.5 sm:px-5 py-2 sm:py-3 rounded-full text-xs sm:text-sm shadow-sm"
               >
-                <span className="text-lg">{emoji}</span>
+                <span className="text-base sm:text-lg">{emoji}</span>
                 <span>{label}</span>
               </div>
             ))}
@@ -159,10 +159,10 @@ export default function AdmissionsPage() {
         <div className="container-custom">
           <h2 className="section-heading text-center mb-12">Admission Requirements</h2>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-10 items-start">
             {/* Left — Requirements list */}
             <div>
-              <div className="card border border-green-200 bg-white p-8">
+              <div className="card border border-green-200 bg-white p-5 sm:p-8">
                 <h3 className="font-heading text-xl font-semibold text-primary mb-6 flex items-center gap-2">
                   <BookOpen className="w-5 h-5 text-gold" />
                   Requirements for Admission
@@ -190,14 +190,14 @@ export default function AdmissionsPage() {
 
             {/* Right — Student attire */}
             <div>
-              <div className="card border border-green-200 bg-white p-8">
-                <h3 className="font-heading text-xl font-semibold text-primary mb-6 flex items-center gap-2">
+              <div className="card border border-green-200 bg-white p-5 sm:p-8">
+                <h3 className="font-heading text-xl font-semibold text-primary mb-5 sm:mb-6 flex items-center gap-2">
                   <User className="w-5 h-5 text-gold" />
                   Required Student Attire
                 </h3>
 
                 {/* Placeholder box */}
-                <div className="placeholder-box flex flex-col items-center justify-center gap-3 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50 py-14 px-6 text-center mb-5">
+                <div className="placeholder-box flex flex-col items-center justify-center gap-3 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50 py-10 sm:py-14 px-4 sm:px-6 text-center mb-5">
                   <Camera className="w-12 h-12 text-gray-400" />
                   <p className="font-semibold text-gray-600 text-base">
                     Student Attire Photograph
@@ -221,10 +221,10 @@ export default function AdmissionsPage() {
         <div className="container-custom">
           <div className="max-w-2xl mx-auto text-center">
             {/* Large gold fee amount */}
-            <div className="text-7xl font-heading font-bold text-gold mb-2 tracking-tight">
+            <div className="text-5xl sm:text-7xl font-heading font-bold text-gold mb-2 tracking-tight">
               GH₵2
             </div>
-            <p className="text-gold font-semibold text-lg uppercase tracking-widest mb-6">
+            <p className="text-gold font-semibold text-base sm:text-lg uppercase tracking-widest mb-5 sm:mb-6">
               Compulsory Daily Student Fee
             </p>
 
@@ -289,7 +289,7 @@ export default function AdmissionsPage() {
               <form
                 onSubmit={handleSubmit}
                 noValidate
-                className="card border border-gray-200 p-8 space-y-6"
+                className="card border border-gray-200 p-5 sm:p-8 space-y-5 sm:space-y-6"
               >
                 {/* Student's Full Name */}
                 <div>
@@ -310,7 +310,7 @@ export default function AdmissionsPage() {
                     value={formData.studentName}
                     onChange={handleInputChange}
                     placeholder="Enter student's full name"
-                    className={`w-full border rounded-lg px-4 py-3 text-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition ${
+                    className={`w-full border rounded-lg px-4 py-3 text-gray-800 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary transition ${
                       formErrors.studentName
                         ? 'border-red-400 bg-red-50'
                         : 'border-gray-300 bg-white'
@@ -342,7 +342,7 @@ export default function AdmissionsPage() {
                     value={formData.studentAge}
                     onChange={handleInputChange}
                     placeholder="Enter student's age (3 – 18)"
-                    className={`w-full border rounded-lg px-4 py-3 text-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition ${
+                    className={`w-full border rounded-lg px-4 py-3 text-gray-800 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary transition ${
                       formErrors.studentAge
                         ? 'border-red-400 bg-red-50'
                         : 'border-gray-300 bg-white'
@@ -374,7 +374,7 @@ export default function AdmissionsPage() {
                     value={formData.guardianName}
                     onChange={handleInputChange}
                     placeholder="Enter parent or guardian's name"
-                    className="w-full border border-gray-300 bg-white rounded-lg px-4 py-3 text-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition"
+                    className="w-full border border-gray-300 bg-white rounded-lg px-4 py-3 text-gray-800 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary transition"
                   />
                 </div>
 
@@ -398,7 +398,7 @@ export default function AdmissionsPage() {
                     value={formData.phoneNumber}
                     onChange={handleInputChange}
                     placeholder="e.g. 0541234567"
-                    className={`w-full border rounded-lg px-4 py-3 text-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition ${
+                    className={`w-full border rounded-lg px-4 py-3 text-gray-800 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary transition ${
                       formErrors.phoneNumber
                         ? 'border-red-400 bg-red-50'
                         : 'border-gray-300 bg-white'
@@ -524,6 +524,6 @@ export default function AdmissionsPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

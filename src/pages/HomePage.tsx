@@ -119,7 +119,7 @@ const IntroductionSection: React.FC = () => (
 
         {/* Decorative right column */}
         <div className="flex justify-center">
-          <div className="bg-primary rounded-2xl p-10 flex flex-col items-center text-center shadow-xl max-w-sm w-full">
+          <div className="bg-primary rounded-2xl p-6 sm:p-10 flex flex-col items-center text-center shadow-xl max-w-sm w-full">
             <img
               src="/images/logo.jpg"
               alt="AL-MUSTAFEED"
@@ -515,13 +515,13 @@ const AdmissionsPreviewSection: React.FC = () => (
             </span>
           </div>
 
-          <div className="flex flex-wrap gap-4">
-            <Link to="/admissions" className="btn-primary">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+            <Link to="/admissions" className="btn-primary w-full sm:w-auto">
               Enquire About Admission
             </Link>
             <a
               href="tel:0548863530"
-              className="btn-secondary inline-flex items-center gap-2"
+              className="btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2"
             >
               <Phone size={16} />
               Call: 0548863530
@@ -531,7 +531,7 @@ const AdmissionsPreviewSection: React.FC = () => (
 
         {/* Decorative right column */}
         <div className="flex justify-center">
-          <div className="bg-primary rounded-2xl p-10 w-full max-w-sm shadow-2xl text-center">
+          <div className="bg-primary rounded-2xl p-6 sm:p-10 w-full max-w-sm shadow-2xl text-center">
             <div className="bg-gold/20 rounded-full p-6 w-24 h-24 flex items-center justify-center mx-auto mb-6">
               <GraduationCap className="text-gold" size={40} />
             </div>
@@ -639,7 +639,7 @@ const ContactPreviewSection: React.FC = () => (
 // ─────────────────────────────────────────────
 const HomePage: React.FC = () => {
   return (
-    <main>
+    <div>
       <HeroSection />
       <IntroductionSection />
       <AboutPreviewSection />
@@ -649,7 +649,7 @@ const HomePage: React.FC = () => {
       <AchievementsPreviewSection />
       <AdmissionsPreviewSection />
       <ContactPreviewSection />
-    </main>
+    </div>
   );
 };
 

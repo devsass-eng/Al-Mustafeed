@@ -110,7 +110,7 @@ const AboutPage: React.FC = () => {
                 <img
                   src="/images/pc hero section.jpg"
                   alt="AL-MUSTAFEED Institution"
-                  className="w-full h-72 object-cover"
+                  className="w-full h-56 sm:h-72 object-cover"
                   onError={(e) => {
                     (e.currentTarget as HTMLImageElement).style.display = 'none';
                     const parent = (e.currentTarget as HTMLImageElement).parentElement;
@@ -142,16 +142,16 @@ const AboutPage: React.FC = () => {
       <section className="section-padding bg-green-50">
         <div className="container-custom">
           <h2 className="section-heading text-center mb-10">Mission &amp; Vision</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
             {/* Mission */}
-            <div className="bg-primary text-white rounded-2xl p-8 flex flex-col gap-5 shadow-md">
-              <div className="flex items-center gap-4">
-                <div className="bg-white/20 rounded-full p-3">
-                  <Target className="w-7 h-7 text-gold" />
+            <div className="bg-primary text-white rounded-2xl p-6 sm:p-8 flex flex-col gap-4 sm:gap-5 shadow-md">
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="bg-white/20 rounded-full p-3 shrink-0">
+                  <Target className="w-6 h-6 sm:w-7 sm:h-7 text-gold" />
                 </div>
-                <h3 className="text-2xl font-heading font-bold">Our Mission</h3>
+                <h3 className="text-xl sm:text-2xl font-heading font-bold">Our Mission</h3>
               </div>
-              <p className="leading-relaxed text-green-100">
+              <p className="leading-relaxed text-sm sm:text-base text-green-100">
                 To provide quality Qur'anic and Islamic education, nurturing individuals with
                 sound Islamic knowledge, proper Qur'anic recitation, memorization and good moral
                 values.
@@ -159,14 +159,14 @@ const AboutPage: React.FC = () => {
             </div>
 
             {/* Vision */}
-            <div className="bg-white border-2 border-primary rounded-2xl p-8 flex flex-col gap-5 shadow-md">
-              <div className="flex items-center gap-4">
-                <div className="bg-green-50 rounded-full p-3">
-                  <Eye className="w-7 h-7 text-primary" />
+            <div className="bg-white border-2 border-primary rounded-2xl p-6 sm:p-8 flex flex-col gap-4 sm:gap-5 shadow-md">
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="bg-green-50 rounded-full p-3 shrink-0">
+                  <Eye className="w-6 h-6 sm:w-7 sm:h-7 text-primary" />
                 </div>
-                <h3 className="text-2xl font-heading font-bold text-primary">Our Vision</h3>
+                <h3 className="text-xl sm:text-2xl font-heading font-bold text-primary">Our Vision</h3>
               </div>
-              <p className="leading-relaxed text-gray-700">
+              <p className="leading-relaxed text-sm sm:text-base text-gray-700">
                 To become a leading institution for Qur'anic and Islamic education, producing
                 individuals who are knowledgeable in Islam, proficient in Qur'anic recitation
                 and guided by Islamic values.
@@ -206,13 +206,13 @@ const AboutPage: React.FC = () => {
           <p className="text-green-200 text-center max-w-2xl mx-auto mb-12">
             AL-MUSTAFEED is guided by six clear and purposeful institutional objectives.
           </p>
-          <ol className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+          <ol className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 max-w-5xl mx-auto">
             {objectives.map((obj, idx) => (
-              <li key={idx} className="flex items-start gap-5">
-                <span className="text-5xl font-heading font-extrabold text-gold leading-none shrink-0">
+              <li key={idx} className="flex items-start gap-3.5 sm:gap-5">
+                <span className="text-3xl sm:text-5xl font-heading font-extrabold text-gold leading-none shrink-0">
                   {idx + 1}
                 </span>
-                <p className="text-green-100 leading-relaxed pt-2">{obj}</p>
+                <p className="text-green-100 text-sm sm:text-base leading-relaxed pt-1 sm:pt-2">{obj}</p>
               </li>
             ))}
           </ol>

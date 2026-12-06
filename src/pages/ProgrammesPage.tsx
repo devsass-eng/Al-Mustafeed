@@ -160,7 +160,7 @@ const ProgrammeSection: React.FC<ProgrammeSectionProps> = ({ programme, index })
       className={`section-padding ${index % 2 !== 0 ? 'bg-gray-50' : 'bg-white'}`}
     >
       <div className="container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
           {isOdd ? (
             <>
               <div>{visualBlock}</div>

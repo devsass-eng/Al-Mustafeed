@@ -66,14 +66,14 @@ const ContactInfoCard: React.FC<ContactInfoCardProps> = ({
   children,
   accentColor = '#1a5c2e',
 }) => (
-  <div className="card flex gap-4 items-start p-5">
+  <div className="card flex gap-3.5 sm:gap-4 items-start p-4 sm:p-5">
     <div
-      className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center"
+      className="flex-shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-full flex items-center justify-center"
       style={{ backgroundColor: `${accentColor}1a` }}
     >
       <span style={{ color: accentColor }}>{icon}</span>
     </div>
-    <div>
+    <div className="min-w-0">
       <h3 className="font-heading font-semibold text-gray-800 mb-1">{title}</h3>
       {children}
     </div>
@@ -145,14 +145,14 @@ const ContactPage: React.FC = () => {
   // ── Shared input class ────────────────────────────────────────────────────
 
   const inputClass =
-    'w-full border border-gray-300 rounded-lg px-4 py-3 text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow duration-200';
+    'w-full border border-gray-300 rounded-lg px-4 py-3 text-base sm:text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow duration-200';
 
   const errorClass = 'text-red-600 text-sm mt-1';
 
   // ── Render ────────────────────────────────────────────────────────────────
 
   return (
-    <main>
+    <div>
       {/* ── 1. Hero ───────────────────────────────────────────────────────── */}
       <PageHero
         title="Contact Us"
@@ -256,7 +256,7 @@ const ContactPage: React.FC = () => {
             </div>
 
             {/* ── RIGHT: Contact Form ───────────────────────────────────── */}
-            <div className="bg-gray-50 rounded-2xl p-8 shadow-sm border border-gray-100">
+            <div className="bg-gray-50 rounded-2xl p-5 sm:p-8 shadow-sm border border-gray-100">
               <h2 className="font-heading text-2xl font-bold text-gray-800 mb-2">
                 Send Us a Message
               </h2>
@@ -495,7 +495,7 @@ const ContactPage: React.FC = () => {
             {/* Call Now tile */}
             <a
               href="tel:0548863530"
-              className="group flex flex-col items-center justify-center gap-3 py-10 px-6 hover:bg-white/10 transition-colors duration-200 text-center"
+              className="group flex flex-col items-center justify-center gap-3 py-7 sm:py-10 px-4 sm:px-6 hover:bg-white/10 transition-colors duration-200 text-center"
             >
               <div className="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center group-hover:bg-gold/30 transition-colors duration-200">
                 <Phone size={28} className="text-white" />
@@ -518,7 +518,7 @@ const ContactPage: React.FC = () => {
               href={WHATSAPP_HREF}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col items-center justify-center gap-3 py-10 px-6 hover:bg-white/10 transition-colors duration-200 text-center"
+              className="group flex flex-col items-center justify-center gap-3 py-7 sm:py-10 px-4 sm:px-6 hover:bg-white/10 transition-colors duration-200 text-center"
             >
               <div className="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center group-hover:bg-gold/30 transition-colors duration-200">
                 <WhatsAppIcon size={30} color="#ffffff" />
@@ -538,7 +538,7 @@ const ContactPage: React.FC = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 };
 
