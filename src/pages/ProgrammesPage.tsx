@@ -101,7 +101,7 @@ const ProgrammeSection: React.FC<ProgrammeSectionProps> = ({ programme, index })
   const visualBlock = (
     <div className="flex items-stretch">
       <div
-        className={`placeholder-box w-full min-h-[380px] flex flex-col items-center justify-center gap-6 rounded-2xl border-2 border-dashed ${borderAccent} bg-gray-50`}
+        className={`placeholder-box w-full min-h-[240px] sm:min-h-[300px] lg:min-h-[380px] flex flex-col items-center justify-center gap-4 sm:gap-6 rounded-2xl border-2 border-dashed ${borderAccent} bg-gray-50`}
       >
         <div className={`${placeholderIconBg} p-6 rounded-full ${iconColorClass}`}>
           {programme.icon}

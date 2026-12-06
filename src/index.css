@@ -5,10 +5,11 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
   }
 
   body {
-    @apply text-gray-800 bg-white font-sans;
+    @apply text-gray-800 bg-white font-sans overflow-x-hidden;
   }
 
   h1, h2, h3, h4 {
@@ -18,23 +19,23 @@
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-lg hover:bg-primary-dark transition-all duration-200 shadow-md hover:shadow-lg;
+    @apply inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 min-h-[44px] bg-primary text-white text-sm sm:text-base font-semibold rounded-lg hover:bg-primary-dark transition-all duration-200 shadow-md hover:shadow-lg;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-all duration-200;
+    @apply inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 min-h-[44px] border-2 border-primary text-primary text-sm sm:text-base font-semibold rounded-lg hover:bg-primary hover:text-white transition-all duration-200;
   }
 
   .btn-gold {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-gold text-white font-semibold rounded-lg hover:bg-gold-dark transition-all duration-200 shadow-md hover:shadow-lg;
+    @apply inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 min-h-[44px] bg-gold text-white text-sm sm:text-base font-semibold rounded-lg hover:bg-gold-dark transition-all duration-200 shadow-md hover:shadow-lg;
   }
 
   .section-heading {
-    @apply text-3xl md:text-4xl font-heading font-bold text-primary mb-4;
+    @apply text-2xl sm:text-3xl md:text-4xl font-heading font-bold text-primary mb-4;
   }
 
   .section-subheading {
-    @apply text-lg text-gray-600 max-w-2xl mx-auto;
+    @apply text-base sm:text-lg text-gray-600 max-w-2xl mx-auto;
   }
 
   .card {
@@ -42,7 +43,7 @@
   }
 
   .section-padding {
-    @apply py-16 md:py-24;
+    @apply py-12 sm:py-16 md:py-24;
   }
 
   .container-custom {

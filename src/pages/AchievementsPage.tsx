@@ -486,7 +486,7 @@ const AchievementsPage: React.FC = () => {
       </section>
 
       {/* ── Sticky Anchor Navigation ──────────────────────────────────────── */}
-      <div className="sticky top-0 z-30 bg-white border-b border-gray-200 shadow-sm">
+      <div className="sticky top-16 md:top-20 z-30 bg-white border-b border-gray-200 shadow-sm">
         <div className="container-custom">
           <nav
             aria-label="Achievements sections"
@@ -517,7 +517,7 @@ const AchievementsPage: React.FC = () => {
       {/* ════════════════════════════════════════════════════════════════════
           SECTION 1 — QUR'AN RECITATION
       ════════════════════════════════════════════════════════════════════ */}
-      <section id="quran-recitation" className="section-padding bg-white scroll-mt-16">
+      <section id="quran-recitation" className="section-padding bg-white scroll-mt-32 md:scroll-mt-36">
         <div className="container-custom">
           {/* Heading */}
           <div className="flex items-center gap-3 mb-3">
@@ -543,7 +543,7 @@ const AchievementsPage: React.FC = () => {
       {/* ════════════════════════════════════════════════════════════════════
           SECTION 2 — QUR'AN MEMORIZATION (HIFZ)
       ════════════════════════════════════════════════════════════════════ */}
-      <section id="quran-memorization" className="section-padding bg-green-50 scroll-mt-16">
+      <section id="quran-memorization" className="section-padding bg-green-50 scroll-mt-32 md:scroll-mt-36">
         <div className="container-custom">
           {/* Heading */}
           <div className="flex items-center gap-3 mb-3">
@@ -569,7 +569,7 @@ const AchievementsPage: React.FC = () => {
       {/* ════════════════════════════════════════════════════════════════════
           SECTION 3 — TAJWEED SKILLS
       ════════════════════════════════════════════════════════════════════ */}
-      <section id="tajweed-skills" className="section-padding bg-white scroll-mt-16">
+      <section id="tajweed-skills" className="section-padding bg-white scroll-mt-32 md:scroll-mt-36">
         <div className="container-custom">
           {/* Heading */}
           <div className="flex items-center gap-3 mb-3">
@@ -595,7 +595,7 @@ const AchievementsPage: React.FC = () => {
       {/* ════════════════════════════════════════════════════════════════════
           SECTION 4 — ISLAMIC KNOWLEDGE
       ════════════════════════════════════════════════════════════════════ */}
-      <section id="islamic-knowledge" className="section-padding bg-green-50 scroll-mt-16">
+      <section id="islamic-knowledge" className="section-padding bg-green-50 scroll-mt-32 md:scroll-mt-36">
         <div className="container-custom">
           {/* Heading */}
           <div className="flex items-center gap-3 mb-3">
@@ -621,7 +621,7 @@ const AchievementsPage: React.FC = () => {
       {/* ════════════════════════════════════════════════════════════════════
           SECTION 5 — DUAS & SUPPLICATIONS
       ════════════════════════════════════════════════════════════════════ */}
-      <section id="duas-supplications" className="section-padding bg-white scroll-mt-16">
+      <section id="duas-supplications" className="section-padding bg-white scroll-mt-32 md:scroll-mt-36">
         <div className="container-custom">
           {/* Heading */}
           <div className="flex items-center gap-3 mb-3">

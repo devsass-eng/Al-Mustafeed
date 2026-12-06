@@ -33,15 +33,15 @@ export default function Navbar() {
       <nav className="container-custom">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 shrink-0" onClick={close}>
+          <Link to="/" className="flex items-center gap-2.5 sm:gap-3 min-w-0" onClick={close}>
             <img
               src="/images/logo.jpg"
               alt="AL-MUSTAFEED Logo"
-              className="h-10 w-10 md:h-12 md:w-12 rounded-full object-cover border-2 border-primary"
+              className="h-10 w-10 md:h-12 md:w-12 rounded-full object-cover border-2 border-primary shrink-0"
             />
-            <div className="leading-tight">
-              <span className="block font-heading font-bold text-primary text-sm md:text-base">AL-MUSTAFEED</span>
-              <span className="block text-xs text-gray-500 font-sans">Qur'an Learning Institution</span>
+            <div className="leading-tight min-w-0">
+              <span className="block font-heading font-bold text-primary text-sm md:text-base truncate">AL-MUSTAFEED</span>
+              <span className="block text-[11px] sm:text-xs text-gray-500 font-sans truncate">Qur'an Learning Institution</span>
             </div>
           </Link>
 
@@ -75,11 +75,11 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       <div
-        className={`lg:hidden overflow-hidden transition-all duration-300 ease-in-out ${
-          isOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'
+        className={`lg:hidden transition-all duration-300 ease-in-out ${
+          isOpen ? 'max-h-[calc(100vh-4rem)] overflow-y-auto opacity-100' : 'max-h-0 overflow-hidden opacity-0'
         } bg-white border-t border-gray-100 shadow-lg`}
       >
-        <ul className="container-custom py-4 flex flex-col gap-1">
+        <ul className="container-custom py-3 flex flex-col gap-1">
           {navLinks.map(({ to, label }) => (
             <li key={to}>
               <NavLink
@@ -87,7 +87,7 @@ export default function Navbar() {
                 end={to === '/'}
                 onClick={close}
                 className={({ isActive }) =>
-                  `block px-4 py-3 rounded-lg text-gray-700 font-medium transition-colors ${
+                  `flex items-center min-h-[44px] px-4 py-2.5 rounded-lg text-gray-700 font-medium transition-colors ${
                     isActive ? 'bg-primary text-white' : 'hover:bg-green-50 hover:text-primary'
                   }`
                 }

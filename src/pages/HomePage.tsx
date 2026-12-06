@@ -35,46 +35,46 @@ const HeroSection: React.FC = () => (
     <div className="absolute inset-0 bg-black/55" />
 
     {/* Content */}
-    <div className="relative z-10 container-custom flex flex-col items-center text-center px-4 py-20">
+    <div className="relative z-10 container-custom flex flex-col items-center text-center px-4 pt-24 pb-16 sm:py-20">
       {/* Logo */}
       <img
         src="/images/logo.jpg"
         alt="AL-MUSTAFEED Logo"
-        className="h-28 w-28 rounded-full border-4 border-white object-cover mb-6 shadow-2xl"
+        className="h-20 w-20 sm:h-24 sm:w-24 md:h-28 md:w-28 rounded-full border-4 border-white object-cover mb-5 sm:mb-6 shadow-2xl"
       />
 
       {/* Institution name */}
-      <p className="text-gold font-heading font-semibold tracking-widest uppercase text-sm md:text-base mb-3 drop-shadow">
+      <p className="text-gold font-heading font-semibold tracking-widest uppercase text-xs sm:text-sm md:text-base mb-2 sm:mb-3 drop-shadow">
         AL-MUSTAFEED
       </p>
 
       {/* Main heading */}
-      <h1 className="font-heading text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight max-w-4xl mb-6 drop-shadow-lg">
+      <h1 className="font-heading text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight max-w-4xl mb-4 sm:mb-6 drop-shadow-lg">
         Building Knowledge Through the{' '}
         <span className="text-gold">Light of the Qur'an.</span>
       </h1>
 
       {/* Sub-text */}
-      <p className="text-white/90 text-base sm:text-lg md:text-xl max-w-2xl mb-10 leading-relaxed">
+      <p className="text-white/90 text-sm sm:text-lg md:text-xl max-w-2xl mb-8 sm:mb-10 leading-relaxed">
         Welcome to AL-MUSTAFEED, where we nurture Qur'anic knowledge, proper
         recitation, memorization and Islamic values.
       </p>
 
       {/* CTA Buttons */}
-      <div className="flex flex-wrap gap-4 justify-center mb-12">
-        <Link to="/programmes" className="btn-gold">
+      <div className="flex flex-col sm:flex-row w-full sm:w-auto gap-3 sm:gap-4 justify-center mb-8 sm:mb-12">
+        <Link to="/programmes" className="btn-gold w-full sm:w-auto">
           Explore Our Programmes
         </Link>
         <Link
           to="/admissions"
-          className="inline-flex items-center justify-center px-6 py-3 rounded-md font-semibold border-2 border-white text-white bg-transparent hover:bg-white hover:text-primary transition-colors duration-200"
+          className="inline-flex items-center justify-center w-full sm:w-auto min-h-[44px] px-5 sm:px-6 py-3 rounded-lg font-semibold text-sm sm:text-base border-2 border-white text-white bg-transparent hover:bg-white hover:text-primary transition-colors duration-200"
         >
           Enquire About Admission
         </Link>
       </div>
 
       {/* Decorative Arabic text */}
-      <p className="text-white/40 font-heading text-2xl md:text-3xl tracking-widest select-none">
+      <p className="text-white/40 font-heading text-xl sm:text-2xl md:text-3xl tracking-widest select-none">
         بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
       </p>
     </div>
@@ -195,7 +195,7 @@ const AboutPreviewSection: React.FC = () => (
           <img
             src="/images/pc hero section.jpg"
             alt="AL-MUSTAFEED Institution"
-            className="w-full h-80 md:h-96 object-cover rounded-2xl shadow-2xl"
+            className="w-full h-60 sm:h-80 md:h-96 object-cover rounded-2xl shadow-2xl"
           />
           <div className="absolute -bottom-5 -left-5 bg-primary text-white rounded-xl px-6 py-4 shadow-xl hidden md:block">
             <p className="font-heading text-3xl font-bold text-gold">2021</p>
@@ -254,11 +254,11 @@ const ProgrammesPreviewSection: React.FC = () => (
         <div className="w-16 h-1 bg-gold mx-auto mt-3 rounded-full" />
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 mb-10">
         {programmes.map((prog) => (
           <div
             key={prog.title}
-            className="card border-t-4 border-t-gold flex flex-col gap-4 hover:shadow-xl transition-shadow duration-300"
+            className="card p-5 sm:p-6 border-t-4 border-t-gold flex flex-col gap-3 sm:gap-4 hover:shadow-xl transition-shadow duration-300"
           >
             <div className="text-primary">{prog.icon}</div>
             <h3 className="font-heading text-primary font-bold text-lg">
@@ -378,11 +378,11 @@ const WhyChooseSection: React.FC = () => (
         <div className="w-16 h-1 bg-gold mx-auto mt-3 rounded-full" />
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
         {features.map((feature) => (
           <div
             key={feature.title}
-            className="card flex gap-5 hover:shadow-xl transition-shadow duration-300 items-start"
+            className="card p-5 sm:p-6 flex gap-4 sm:gap-5 hover:shadow-xl transition-shadow duration-300 items-start"
           >
             <div className="bg-primary text-white rounded-full p-3 flex-shrink-0 mt-1">
               {feature.icon}

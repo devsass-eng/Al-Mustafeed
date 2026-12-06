@@ -228,7 +228,7 @@ const AboutPage: React.FC = () => {
             providing quality Qur'anic and Islamic education.
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {Array.from({ length: 8 }, (_, i) => i + 1).map((num) => (
               <div
                 key={num}
@@ -306,7 +306,7 @@ const AboutPage: React.FC = () => {
             foundational reading to advanced Qur'anic knowledge.
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
             {Array.from({ length: 7 }, (_, i) => i + 1).map((level) => (
               <div
                 key={level}

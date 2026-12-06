@@ -192,20 +192,20 @@ const Lightbox: React.FC<LightboxProps> = ({
       {/* Prev button */}
       <button
         onClick={onPrev}
-        className="absolute left-3 sm:left-6 z-10 p-2 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors disabled:opacity-30"
+        className="absolute left-2 sm:left-6 z-10 p-2 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors disabled:opacity-30"
         aria-label="Previous image"
         disabled={currentIndex === 0}
       >
-        <ChevronLeft size={32} />
+        <ChevronLeft size={26} className="sm:w-8 sm:h-8" />
       </button>
 
       {/* Main content */}
-      <div className="flex flex-col items-center w-full max-w-3xl mx-12 sm:mx-20 px-4">
+      <div className="flex flex-col items-center w-full max-w-3xl mx-10 sm:mx-20 px-2 sm:px-4">
         {/* Placeholder preview */}
-        <div className="w-full aspect-[4/3] bg-gray-800 border-2 border-dashed border-gray-500 rounded-xl flex flex-col items-center justify-center gap-4 mb-5">
-          <Camera size={72} className="text-gray-500" />
-          <span className="text-gray-400 font-heading text-xl text-center px-4">{item.label}</span>
-          <span className="text-gray-500 text-sm text-center px-6">{item.description}</span>
+        <div className="w-full aspect-[4/3] bg-gray-800 border-2 border-dashed border-gray-500 rounded-xl flex flex-col items-center justify-center gap-3 sm:gap-4 mb-4 sm:mb-5 p-4">
+          <Camera size={48} className="text-gray-500 sm:w-[72px] sm:h-[72px]" />
+          <span className="text-gray-300 font-heading text-base sm:text-xl text-center px-2">{item.label}</span>
+          <span className="text-gray-400 text-xs sm:text-sm text-center px-2 sm:px-6">{item.description}</span>
         </div>
 
         {/* Meta */}
@@ -213,8 +213,8 @@ const Lightbox: React.FC<LightboxProps> = ({
           <span className="inline-block bg-primary/70 text-white text-xs font-semibold uppercase tracking-widest rounded-full px-3 py-1 mb-2">
             {item.category}
           </span>
-          <p className="text-white font-heading text-lg">{item.label}</p>
-          <p className="text-gray-400 text-sm mt-1">
+          <p className="text-white font-heading text-base sm:text-lg">{item.label}</p>
+          <p className="text-gray-400 text-xs sm:text-sm mt-1">
             {currentIndex + 1} / {items.length}
           </p>
         </div>
@@ -223,11 +223,11 @@ const Lightbox: React.FC<LightboxProps> = ({
       {/* Next button */}
       <button
         onClick={onNext}
-        className="absolute right-3 sm:right-6 z-10 p-2 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors disabled:opacity-30"
+        className="absolute right-2 sm:right-6 z-10 p-2 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors disabled:opacity-30"
         aria-label="Next image"
         disabled={currentIndex === items.length - 1}
       >
-        <ChevronRight size={32} />
+        <ChevronRight size={26} className="sm:w-8 sm:h-8" />
       </button>
     </div>
   )
@@ -408,7 +408,7 @@ const GalleryPage: React.FC = () => {
 
           {/* ── Gallery grid ── */}
           {filteredItems.length > 0 ? (
-            <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
               {filteredItems.map((item, index) => (
                 <button
                   key={item.id}

@@ -7,7 +7,7 @@ interface PageHeroProps {
 export default function PageHero({ title, subtitle, breadcrumb }: PageHeroProps) {
   return (
     <section
-      className="relative pt-28 pb-16 md:pt-36 md:pb-20 bg-primary overflow-hidden"
+      className="relative pt-24 pb-12 sm:pt-28 sm:pb-16 md:pt-36 md:pb-20 bg-primary overflow-hidden"
     >
       {/* Decorative background pattern */}
       <div className="absolute inset-0 opacity-5">
@@ -23,11 +23,11 @@ export default function PageHero({ title, subtitle, breadcrumb }: PageHeroProps)
         {breadcrumb && (
           <p className="text-gold text-sm font-medium mb-3 tracking-wider uppercase">{breadcrumb}</p>
         )}
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold leading-tight mb-4">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold leading-tight mb-3 sm:mb-4">
           {title}
         </h1>
         {subtitle && (
-          <p className="text-green-100 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+          <p className="text-green-100 text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
             {subtitle}
           </p>
         )}
