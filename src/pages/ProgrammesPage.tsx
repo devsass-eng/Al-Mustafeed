@@ -130,7 +130,7 @@ const ProgrammeSection: React.FC<ProgrammeSectionProps> = ({ programme, index })
         <p className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-1">
           Programme {programme.id}
         </p>
-        <h2 className="font-heading text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+        <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
           {programme.heading}
         </h2>
       </div>
@@ -223,7 +223,7 @@ const ProgrammesPage: React.FC = () => {
             Daily Student Fee: GH₵2
           </div>
 
-          <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
             Ready to Enrol?
           </h2>
           <p className="text-white/80 text-base md:text-lg max-w-xl mx-auto mb-10">

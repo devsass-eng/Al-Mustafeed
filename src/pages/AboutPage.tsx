@@ -84,7 +84,7 @@ const AboutPage: React.FC = () => {
       {/* ── 2. History & Background ─────────────────────────────────── */}
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-center">
             {/* Text */}
             <div>
               <h2 className="section-heading">Our History &amp; Background</h2>
@@ -200,7 +200,7 @@ const AboutPage: React.FC = () => {
       {/* ── 5. Institutional Objectives ─────────────────────────────── */}
       <section className="section-padding bg-primary text-white">
         <div className="container-custom">
-          <h2 className="text-3xl md:text-4xl font-heading font-bold text-gold text-center mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-bold text-gold text-center mb-4">
             Our Objectives
           </h2>
           <p className="text-green-200 text-center max-w-2xl mx-auto mb-12">
@@ -312,7 +312,7 @@ const AboutPage: React.FC = () => {
                 key={level}
                 className="card border-l-4 border-gold flex flex-col gap-3 p-5 hover:shadow-md transition-shadow duration-200"
               >
-                <span className="text-5xl font-heading font-extrabold text-gold leading-none">
+                <span className="text-4xl sm:text-5xl font-heading font-extrabold text-gold leading-none">
                   {level}
                 </span>
                 <h3 className="font-heading font-bold text-primary text-lg">Level {level}</h3>

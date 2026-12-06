@@ -92,7 +92,7 @@ const IntroductionSection: React.FC = () => (
         <div className="w-16 h-1 bg-gold mx-auto mt-3 rounded-full" />
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-center">
         {/* Text column */}
         <div>
           <p className="text-gray-700 text-lg leading-relaxed mb-5">
@@ -157,7 +157,7 @@ const keyFacts = [
 const AboutPreviewSection: React.FC = () => (
   <section className="bg-green-50 section-padding">
     <div className="container-custom">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-center">
         {/* Text column */}
         <div>
           <p className="text-gold font-semibold uppercase tracking-widest text-sm mb-2">
@@ -450,7 +450,7 @@ const AchievementsPreviewSection: React.FC = () => (
         {achievementPlaceholders.map((item) => (
           <div
             key={item.label}
-            className="bg-gray-100 border-2 border-dashed border-gray-300 rounded-xl p-8 flex flex-col items-center text-center gap-4"
+            className="bg-gray-100 border-2 border-dashed border-gray-300 rounded-xl p-5 sm:p-8 flex flex-col items-center text-center gap-4"
           >
             <div className="text-gray-400">{item.icon}</div>
             <span className="text-xs font-bold tracking-widest uppercase text-gray-400 bg-gray-200 px-3 py-1 rounded-full">
@@ -481,7 +481,7 @@ const AchievementsPreviewSection: React.FC = () => (
 const AdmissionsPreviewSection: React.FC = () => (
   <section className="bg-white section-padding">
     <div className="container-custom">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-center">
         {/* Text column */}
         <div>
           <p className="text-gold font-semibold uppercase tracking-widest text-sm mb-2">
@@ -569,7 +569,7 @@ const ContactPreviewSection: React.FC = () => (
   <section className="bg-primary section-padding">
     <div className="container-custom">
       <div className="text-center mb-12">
-        <h2 className="font-heading text-white text-3xl md:text-4xl font-bold mb-3">
+        <h2 className="font-heading text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-3">
           Get In Touch
         </h2>
         <div className="w-16 h-1 bg-gold mx-auto rounded-full" />
